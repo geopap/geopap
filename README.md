@@ -98,7 +98,7 @@ The projects below are working proof of how I approach AI. Each one starts from 
 
 | Project | What it shows |
 |---|---|
-| [**AI Act Register**](https://github.com/geopap/ai-act-register) | A free Claude skill for leaders: turns a plain list of AI tools into an EU AI Act register (role, risk class, deadline, obligations and next action, each with its article), an AI-literacy plan by role and questions for legal counsel. Up to date with the Digital Omnibus, with a tested deterministic classifier. |
+| [**EU AI Act Register**](https://github.com/geopap/eu-ai-act-register) | A free Claude skill for leaders: turns a plain list of AI tools into an EU AI Act register (role, risk class, deadline, obligations and next action, each with its article), an AI-literacy plan by role and questions for legal counsel. Up to date with the Digital Omnibus, with a tested deterministic classifier. |
 | [**TravelPlanner**](https://github.com/geopap/travelplanner) | A full-stack product delivered with the Claude Code SDLC model: Next.js, strict TypeScript, Postgres with row-level security, migrations with rollbacks, and automated tests. |
 | [**Shopify CRO Agent Swarm**](https://github.com/geopap/shopify-cro-swarm) | AI tied directly to revenue. Agents find funnel leaks, rank hypotheses, propose changes as pull requests and verify results statistically, with a human approving every change. |
 
