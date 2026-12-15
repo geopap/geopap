@@ -2,13 +2,13 @@
 
 **I turn AI from pilots into measurable P&L impact, with the governance, compliance and security that let it scale.**
 
-I'm a product leader with an engineering background: 14 years in product management, eight of them leading product organisations for consumer brands, their apps and e-commerce. I started as a developer and have led development teams and partners ever since. My focus today is **AI value creation**: choosing the use cases that move net sales and EBITDA, building the product and delivery model around them, and designing controls in from day one instead of bolting them on afterwards.
+I'm a product leader with an engineering background: 14 years in product management, eight of them leading product organisations for consumer brands, their apps and e-commerce. I started as a developer and have led development teams and partners ever since. My focus today is **AI value creation**: choosing the use cases that move net sales and EBITDA, building the product and delivery model around them, and designing controls in from day one instead of bolting them on afterwards. I work where AI meets the organisation: taking tools from pilot into daily use, with the stakeholders, training and adoption metrics that make them stick.
 
 [![Website](https://img.shields.io/badge/Website-georgepapadongonas.com-111827?logo=googlechrome&logoColor=white)](https://georgepapadongonas.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-George%20Papadongonas-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/georgepapadongonas/)
 
 **Track record**
 
-- Relaunched a consumer cooking app as freemium with a premium subscription: **6× monthly active users, 4× revenue**
+- Relaunched a consumer cooking app as freemium with a premium subscription: **600% more monthly active users and 4× revenue**
 - Scaled a global e-commerce business from **low seven to high eight figures** in annual revenue across markets
 - Built and led a **product and engineering organisation of 15+** (product managers, developers, UX, data, digital marketing)
 - Led **multiple agile engineering teams** that built and ran business-critical e-commerce platforms across markets, together with internal developers, external development partners and IT agencies
@@ -66,17 +66,17 @@ The projects below are working proof of how I approach AI. Each one starts from 
 
 #### 4 · [Claude Code SDLC](https://github.com/geopap/claude-code-sdlc): build it with AI-native delivery
 
-**An operating model for AI-native software delivery: 17 specialised agents, an 8-round pipeline and 8 mandatory quality gates, refined over 100+ production sprints.**
+**A Claude Code plugin for AI-native software delivery: one issue → small pull requests → continuous delivery, with independent AI review and people in control of merges and data. Version 2 rebuilds v1 (17 agents and 8 quality gates, used to deliver several applications) around the pull request.**
 
-[**Pipeline**](https://github.com/geopap/claude-code-sdlc#the-pipeline) · [Quality gates](https://github.com/geopap/claude-code-sdlc#8-quality-gates) · [For engineering leaders](https://github.com/geopap/claude-code-sdlc#for-engineering-leaders)
+[**Pipeline**](https://github.com/geopap/claude-code-sdlc#the-pipeline) · [What changed from v1](https://github.com/geopap/claude-code-sdlc#what-changed-from-v1-and-why) · [Install](https://github.com/geopap/claude-code-sdlc#install)
 
-[![Claude Code SDLC](https://raw.githubusercontent.com/geopap/claude-code-sdlc/main/docs/pipeline.png)](https://github.com/geopap/claude-code-sdlc)
+[![Claude Code SDLC v2 pipeline](https://raw.githubusercontent.com/geopap/claude-code-sdlc/main/docs/pipeline.svg)](https://github.com/geopap/claude-code-sdlc#the-pipeline)
 
-- **Separation of duties:** agents that write code never approve it. Every change gets independent code, security and QA review.
-- **Quality gates that cannot be skipped:** Definition of Ready before build, tests and UAT before done, a release checklist with rollback plans before close.
-- **People stay accountable:** humans own scope, UAT sign-off, merges, database migrations and releases. The agents prepare; a person decides.
+- **Separation of duties:** the agents that write code never approve it. Reviewers are read-only because they have no edit tool, not because a prompt asks them to be.
+- **Gates that cannot be skipped:** hooks, required CI checks and CODEOWNERS enforce the rules, so the model isn't simply asked to follow them.
+- **People stay accountable:** a person merges every change and approves high-risk paths. Database migrations need a label that only a person can add.
 
-<sub>**Product lens:** discovery to release in one flow, with KPIs defined before build. **Technology lens:** SDLC design, code review, release management, cost-aware model routing.</sub>
+<sub>**Product lens:** issue to release in one flow, with acceptance criteria defined before build and delivery metrics from real PR data. **Technology lens:** SDLC design, code and security review, CI, release automation, cost-aware model routing.</sub>
 
 #### 5 · [AI Eval Workbench](https://github.com/geopap/ai-eval-workbench): prove it works and is safe
 
@@ -110,6 +110,7 @@ The projects below are working proof of how I approach AI. Each one starts from 
 |---|---|
 | **AI value creation** | Use-case portfolios, business cases, benefits tracking: AI judged by P&L impact, not by demos |
 | **Product leadership** | Strategy into roadmap, OKRs and KPIs, freemium and subscription models, user research, leading and coaching product teams |
+| **AI deployment & adoption** | Taking AI from pilot to daily use: stakeholder mapping, use-case fit, training, change management and adoption metrics |
 | **Technology & delivery leadership** | Development teams and partners, AI-native software delivery, quality gates, budgets, vendors and service management |
 | **Governance, security & compliance** | EU AI Act, ISO/IEC 42001, NIST AI RMF, GDPR, data minimisation, prompt-injection containment, audit trails |
 | **Digital transformation** | Direct-to-consumer, e-commerce, CRM and data platforms across multi-country organisations |
