@@ -66,7 +66,7 @@ The projects below are working proof of how I approach AI. Each one starts from 
 
 #### 4 · [Claude Code SDLC](https://github.com/geopap/claude-code-sdlc): build it with AI-native delivery
 
-**A Claude Code plugin for AI-native software delivery: one issue → small pull requests → continuous delivery, with independent AI review and people in control of merges and data. Version 2 rebuilds the sprint-based v1 (17 agents, 8 quality gates, refined over 100+ production sprints) around the pull request.**
+**A Claude Code plugin for AI-native software delivery: one issue → small pull requests → continuous delivery, with independent AI review and people in control of merges and data. Version 2 rebuilds v1 (17 agents and 8 quality gates, used to deliver several applications) around the pull request.**
 
 [**Pipeline**](https://github.com/geopap/claude-code-sdlc#the-pipeline) · [What changed from v1](https://github.com/geopap/claude-code-sdlc#what-changed-from-v1-and-why) · [Install](https://github.com/geopap/claude-code-sdlc#install)
 
